@@ -1,0 +1,36 @@
+NOIR ATLAS TRAVEL WEBSITE - SIMPLE UPLOAD INSTRUCTIONS
+
+This is a complete ready-to-upload website folder.
+
+STEP 1
+Unzip this folder.
+
+STEP 2
+Go to GitHub and create a repository called:
+noir-atlas-travel
+
+STEP 3
+Upload everything inside this folder:
+- index.html
+- package.json
+- postcss.config.js
+- tailwind.config.js
+- src folder
+- public folder
+- UPLOAD-INSTRUCTIONS.txt
+
+STEP 4
+Go to Vercel.
+Sign in with GitHub.
+Click Add New Project.
+Choose noir-atlas-travel.
+Click Deploy.
+
+VERCEL SETTINGS
+Framework Preset: Vite
+Build Command: npm run build
+Output Directory: dist
+
+Important:
+Do not upload the ZIP file directly to Vercel.
+Unzip it first, then upload the project files to GitHub.
